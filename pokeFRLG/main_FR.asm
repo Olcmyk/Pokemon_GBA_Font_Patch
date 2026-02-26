@@ -34,7 +34,7 @@
 .org ChineseFontAndPunctuationAddresses ;(新字库总大小为0x2CA3C)
 .include "./graphic/fonts.s"
 
-;测试文本
-.include "./strings/testText.s"
+;测试文本（已禁用：演示文本会覆盖游戏原始文本）
+;.include "./strings/testText.s"
 
 .close
